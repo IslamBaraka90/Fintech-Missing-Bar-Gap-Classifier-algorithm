@@ -1,0 +1,24 @@
+# Provenance for the publishing tool — links this standalone repo back to the
+# source topic package in the edufintech monorepo.
+repo_slug: "Fintech-Missing-Bar-Gap-Classifier-algorithm"
+github: "IslamBaraka90/Fintech-Missing-Bar-Gap-Classifier-algorithm"
+visibility: "public"
+
+derives_from:
+  topic_id: "D01-F04-A01"
+  title: "Missing-Bar Gap Classifier"
+  domain_id: "D01"
+  domain: "Market Data Engineering"
+  family_id: "D01-F04"
+  family: "Data Quality"
+  source_path: "algorithms/domains/D01-market-data-engineering/D01-F04-data-quality/D01-F04-A01-missing-bar-gap-classifier"
+
+article_url: "https://thefintechbuilder.com/market-data-engineering/data-quality/missing-bar-gap-classifier/"
+
+languages: ["python", "typescript"]
+
+# Split model: reader keeps the teaching snippet; this repo owns the production
+# classifier, the data-quality summary report, and the Yahoo Finance gap scanner.
+# Note: a classifier, not a numeric series — the "advanced surface" is the report
+# and the calendar gap scanner, not a streaming engine.
+model: "split"

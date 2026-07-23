@@ -1,0 +1,54 @@
+{
+  "name": "fintech-missing-bar-gap-classifier",
+  "version": "0.1.0",
+  "description": "Missing-Bar Gap Classifier for market-data quality — a conservative, evidence-aware diagnosis of why a time bar is absent. Canonical cross-language reference implementation.",
+  "keywords": [
+    "fintech",
+    "missing-bar-gap-classifier",
+    "market-data",
+    "data-quality",
+    "market-data-engineering",
+    "gap-detection",
+    "feed-outage",
+    "trading",
+    "finance",
+    "quant",
+    "algorithm"
+  ],
+  "homepage": "https://thefintechbuilder.com/market-data-engineering/data-quality/missing-bar-gap-classifier/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IslamBaraka90/Fintech-Missing-Bar-Gap-Classifier-algorithm.git"
+  },
+  "license": "MIT",
+  "author": "The Fintech Builder <islam.baraka.90@gmail.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-strip-types --test \"test/*.test.ts\"",
+    "example": "node --experimental-strip-types examples/quickstart.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "optionalDependencies": {
+    "yahoo-finance2": "^2.11.3"
+  }
+}
