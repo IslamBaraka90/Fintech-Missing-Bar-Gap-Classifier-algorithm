@@ -1,7 +1,7 @@
 {
   "name": "fintech-missing-bar-gap-classifier",
   "version": "0.1.0",
-  "description": "Missing-Bar Gap Classifier for market-data quality — a conservative, evidence-aware diagnosis of why a time bar is absent. Canonical cross-language reference implementation.",
+  "description": "Missing-Bar Gap Classifier for market-data quality \u2014 a conservative, evidence-aware diagnosis of why a time bar is absent. Canonical cross-language reference implementation.",
   "keywords": [
     "fintech",
     "missing-bar-gap-classifier",
@@ -46,6 +46,7 @@
     "example": "node --experimental-strip-types examples/quickstart.ts"
   },
   "devDependencies": {
+    "@types/node": "^22.0.0",
     "typescript": "^5.7.0"
   },
   "optionalDependencies": {
